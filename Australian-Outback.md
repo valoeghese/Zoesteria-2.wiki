@@ -8,7 +8,7 @@ After a long walk in the ever-beating hot sun, before you towers a large sandsto
 
 The Australian Outback is an unforgiving place of sparse wildlife and beating sun. But it's more than perfect for those who want to settle down and enjoy a barbie-cooked steak with your mates in the evening, sheltered by an nice shack away from the bustle of normal civilisation.
 
-This biome was originally suggested by the creator of the popular 1.12 modpack, Freebi Peers, for the original Zoesteria mod.
+This biome was originally suggested by the creator of the popular 1.12 modpack "Dungeons Dragons and Space Shuttles", Freebi Peers, for the original Zoesteria mod.
 
 Happy Exploring!
 
