@@ -6,7 +6,7 @@ It's the classic. The original. Arguably one of the best biomes from the origina
 
 Here you will find a forest of pines in an extreme mountainous area. The higher you climb, the trees will find it more difficult to grow, and thus will be less dense and smaller. The trees have adapted to the mountainous areas, and if they grow too close to a cliff will cleverly bend away from the cliff to gain more room to grow. Truly a lively yet extreme and dangerous place fit for all you adventurers.
 
-You will find sparse grass on top of overgrown stone, the layer of dirt greatly thin. Cobbled stone in what seem like paths caress the landscape, as if by the touch of a master landscaper. The nature of these paths also seems to differ depending on whether you are in the northern or southern half of the world...
+You will find sparse grass on top of overgrown stone - merely a thin layer of dirt for the grass to sustain itself on. Cobbled stone in what seem like paths caress the landscape, as if by the touch of a master landscaper. The nature of these paths also seems to differ depending on whether you are in the northern or southern half of the world...
 
 And if you love this biome, you won't be surprised to find that the ancients seemingly agreed with you. Ruins of watchtowers from past civilisations can be found littered occasionally across the landscape.
 
