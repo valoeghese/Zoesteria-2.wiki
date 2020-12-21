@@ -2,7 +2,7 @@ The bluff biome group only contains one biome: `zoesteria:bluff`.
 
 ![](https://cdn.discordapp.com/attachments/524699573491335177/790524157305552907/2020-12-16_00.17.51.png)
 
-It's the classic. Arguably one of the best biomes from the original Zoesteria, back at it again with even more attention to detail in Zoesteria 2!
+It's the classic. The original. Arguably one of the best biomes from the original Zoesteria, back at it again with even more attention to detail in Zoesteria 2!
 
 Here you will find a forest of pines in an extreme mountainous area. The higher you climb, the trees will find it more difficult to grow, and thus will be less dense and smaller. The trees have adapted to the mountainous areas, and if they grow too close to a cliff will cleverly bend away from the cliff to gain more room to grow. Truly a lively place.
 
