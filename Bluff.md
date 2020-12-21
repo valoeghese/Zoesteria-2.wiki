@@ -12,6 +12,8 @@ And if you love this biome, you won't be surprised to find that the ancients see
 
 ![](https://cdn.discordapp.com/attachments/524699573491335177/790525881768476672/2020-12-04_20.44.41.png)
 
+The changes in tree density and size based on the height in the biome were a suggestion from F-32, a moderator and active member in my discord server.
+
 Happy Exploring!
 
 ~Valoeghese
